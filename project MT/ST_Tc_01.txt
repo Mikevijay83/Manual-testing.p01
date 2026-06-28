@@ -1,0 +1,100 @@
+ST_Tc_01	open the shopperstack application, go to beauty page , search eyeliner then add that product to cart and got to cart page , check product should be display then close the app	*check for internet connection                           * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Go to beauty page	NA	beauty page should be display
+			5	search eyeliner	NA	eyeliner should be display
+			6	Add eyeliner in add to cart	NA	eyeliner should be added in cart
+			7	Go to cart page	NA	Cart page should be display along with eyeliner product
+			8	Then click on 		
+						
+						
+						
+			8	click on logout button	NA	welcome page should be display
+			9	Close the browser	NA	Browser should be closed
+						
+ST_Tc_02	open the shopperstack application go to beauty page then order one nailpolish then again come to homepage and then close the app	*check for internet connection                           * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Go to beauty page	NA	beauty page should be display
+			5	click on nailpolish product	NA	nailpolish product should be display
+			6	click on buy now	NA	ordered message should be display
+			7	go to my orders	NA	order page display along with nailpolish product
+			8	come to home page	NA	home page should be displayed
+			8	click on logout button	NA	welcome page should be display
+			9	Close the browser	NA	Browser should be closed
+						
+ST_Tc_03	Open shopperstage application click on beauty feature , click on cream product then give some review/rating then again come homepage then close the app	*check for internet connection                           * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Go to beauty page	NA	beauty page should be display
+			5	click on cream product	NA	cream product shoul be display
+			6	give review for that product	NA	review message should be display
+			7	again go to homepage	NA	homepage should be display
+			8	click on logout button	NA	welcome page should be display
+			9	Close the browser	NA	Browser should be closed
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						

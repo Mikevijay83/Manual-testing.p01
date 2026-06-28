@@ -1,0 +1,359 @@
+FT_Tc_01	Verify that the user can enter a valid first name in the First Name text field on edit profile page	*check for internet connection          * check or browser & URL      *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Select account settings feature	NA	It should display settings option
+			5	click on My profile feature	NA	It should display My profile page
+			6	Click on edit profile button	NA	Edit profile page should be display
+			7	click on FIRST NAME textfield and give inputs	abc	should be accepted
+					abcd	should be accepted
+					ab	error msg should be display
+					abcdtestengineerssaa	should be accepted
+					abcdtestengineerssaas	should be accepted
+					abcdtestengineerssa	should be accepted
+					abcdte	should be accepted
+					abcdtestengine	should be accepted
+					abcdtestengineerssa	should be accepted
+					123	error msg should be display
+					#$%^Y^	error msg should be display
+					djsdjh@@#1223	error msg should be display
+					12213dwd	error msg should be display
+					344@#$	error msg should be display
+					emoji	error msg should be display
+		  			blank	error msg should be display
+			8	click on logout button	NA	welcome page should be display
+			9	Close the browser	NA	Browser should be closed
+						
+FT_Tc_02	Verify that the user can enter a valid last name in the LAST NAME text field on edit profile page	*check for internet connection          * check or browser & URL      *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Select account settings feature	NA	It should display settings option
+			5	click on My profile feature	NA	It should display My profile page
+			6	Click on edit profile button	NA	Edit profile page should be display
+			7	click on LAST NAME textfield and give inputs	abc	should be accepted
+					abcd	should be accepted
+					ab	error msg should be display
+					abcdtestengineerssaa	should be accepted
+					abcdtestengineerssaas	should be accepted
+					abcdtestengineerssa	should be accepted
+					abcdte	should be accepted
+					abcdtestengine	should be accepted
+					abcdtestengineerssa	should be accepted
+					123	error msg should be display
+					#$%^Y^	error msg should be display
+					djsdjh@@#1223	error msg should be display
+					12213dwd	error msg should be display
+					344@#$	error msg should be display
+					emoji	error msg should be display
+					blank	error msg should be display
+			8	click on logout button	NA	welcome page should be display
+			9	Close the browser	NA	Browser should be closed
+						
+FT_Tc_03	Verify that the user can enter a valid PHONE NO text field on edit profile page	*check for internet connection          * check or browser & URL      *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Select account settings feature	NA	It should display settings option
+			5	click on My profile feature	NA	It should display My profile page
+			6	Click on edit profile button	NA	Edit profile page should be display
+			7	click on PHONE NO textfield and give inputs	9876543210	should be accepted
+					98765432109	error msg should be display
+					987654321	error msg should be display
+					abcdefghif	error msg should be display
+					1234567sbcff	error msg should be display
+					1236vshj$%#^	error msg should be display
+					#@$%abcde	error msg should be display
+					98765$#@	error msg should be display
+			8	click on logout button	NA	welcome page should be display
+			9	Close the browser	NA	Browser should be closed
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						

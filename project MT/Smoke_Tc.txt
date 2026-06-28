@@ -1,0 +1,126 @@
+Smoke_Tc_01	Verify that when user clicks on login button ,login page should be display	*check for internet connection    * check or browser & URL	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should bes displayed
+			2	click on login button	NA	login page shoul be displayed
+			3	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_02	Verify that user should be able to login with valid credentials	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	logout from the page	NA	user logout from page
+			5	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_03	Verify that user should be able to click beauty feature it should display beauty products	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	click on beauty feature	NA	It should display proper beauty products
+			5	logout from the page	NA	user logout from page
+			6	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_04	Verify that the user should be able to click on a beauty product and it should display the product details page.	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	click on beauty feature	NA	It should display proper beauty products
+			5	click on lipstick product	NA	It should display proper product/lipstick details
+			6	logout from the page	NA	user logout from page
+			7	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_05	Verify that the user should be able to click and add a product to the wishlist	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	click on beauty feature	NA	It should display proper beauty products
+			5	click a product to wishlist	NA	product should be moved to wishlist
+			6	Go to wishlist	NA	wishlist page should be display along with that product
+			7	logout from the page	NA	user logout from page
+			8	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_06	Verify that the user should be able to apply filters in the Beauty module and filtered products should be displayed	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	click on beauty feature	NA	It should display proper beauty products
+			5	Click filter option	NA	Filter option should be display
+			6	Make some changes in filter option	NA	After filtered proper products should be display
+			7	logout from the page	NA	user logout from page
+			8	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_07	Verify that the user should be able to log out successfully from the application	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	click on beauty feature	NA	It should display proper beauty products
+			5	Click on logout button	NA	Welcome page should be displayed
+			6	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_08	Verify that the ordered beauty product should be displayed in the user's order history	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Click on beauty feature	NA	It should display proper beauty products
+			5	Click & order a product	NA	Product sould be ordered & ordered message should be display
+			6	Go to my orders	NA	My orders page should be display along with ordered product
+			7	Click on logout button	NA	Welcome page should be displayed
+			8	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_09	Verify that the user should be able to view reviews and ratings of a beauty product	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Click on beauty feature	NA	It should display proper beauty products
+			5	click on a product	NA	product should be display
+			6	click on review button	NA	User able to see reviews
+			7	Click on logout button	NA	Welcome page should be displayed
+			8	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_10	Verify that the user click on buy now button it should display payment option	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Click on beauty feature	NA	It should display proper beauty products
+			5	click on a product	NA	product should be display
+			6	Click on buy now button	NA	Payment options should be display
+			7	Click on logout button	NA	Welcome page should be displayed
+			8	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_11	Verify that user able check his product location	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Click on beauty feature	NA	It should display proper beauty products
+			5	click on a check delivery location option	NA	It should be clickable and ask order code
+			6	Enter valid delivery code & click location	Code : 011076	It should be display proper delivery location
+			7	Click on logout button	NA	Welcome page should be displayed
+			8	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_12	Verify that user able to remove product from cart	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Go to cart page	NA	Cart page should be display
+			5	Click on remove product from cart	NA	Product should be removed from cart
+			6	Click on logout button	NA	Welcome page should be displayed
+			7	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_13	Verify that user add many products to cart and it should display overall price properly	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Go to cart page	NA	Cart page should be display
+			5	Check products price on cart page 	NA	It should be display overal products price properly
+			6	Click on logout button	NA	Welcome page should be displayed
+			7	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_14	Verify that user clicks on search bar it should be display previously searched history	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Click on search bar	NA	It should be clickable & it should be display previously searched history
+			5	Click on logout button	NA	Welcome page should be displayed
+			6	close the browser	NA	Browser should be closed
+						
+Smoke_Tc_15	Verify that user able to change address	*check for internet connection          * check or browser & URL     *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	Welcome page should be displayed
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	Username : Vijay@123  Password : vj2004	home page should be displayed
+			4	Go to my address page 	NA	My address page should be display
+			5	Add user address	Address: No,12 nehru street ,pune	Address should be display properly
+			6	Click on logout button	NA	Welcome page should be displayed
+			7	close the browser	NA	Browser should be closed
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						

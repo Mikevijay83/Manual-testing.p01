@@ -1,0 +1,258 @@
+IT_Tc_01	Verify that user is able to add beauty product to cart and product should be displayed in Cart page. 	*check for internet connection                  * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	NA	home page should be displayed
+			4	click on beauty page	NA	Beauty page should be display
+			5	select a product	NA	product should be display 
+			6	add that product to cart	NA	product should be moved to cart
+			7	go to cart page	NA	cart page should be display along with product
+			8	click on logout button	NA	Welcome page should be displayed
+			9	close the browser	NA	Browser should be closed
+						
+IT_Tc_02	Verify that user is able to add beauty product to cart and proceed to payment page successfully.	*check for internet connection                  * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	NA	home page should be displayed
+			4	click on beauty page	NA	Beauty page should be display
+			5	select a product	NA	product should be display 
+			6	add that product to cart	NA	product should be moved to cart
+			7	go to cart page	NA	cart page should be display along with product
+			8	click and buy the product	NA	payment options it should be display
+			9	select google pay option 	NA	It goes to another software & google pay page should be display along with amount
+			10	click and confirm the payment	NA	payment confirmation message should be display
+			11	come to product page	NA	home page should be displayed
+			12	go to my orders	NA	my orders page should be display along with your ordered product
+			13	come to home page	NA	home page should be displayed
+			14	click on logout button	NA	Welcome page should be displayed
+			15	close the browser	NA	Browser should be closed
+						
+						
+IT_Tc_03	Verify that user is able to share a beauty product link through WhatsApp and the receiver is able to open the shared product successfully.	*check for internet connection                  * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	NA	home page should be displayed
+			4	click on beauty page	NA	Beauty page should be display
+			5	select a product	NA	product should be display 
+			6	share that product link to user B on whatsapp	NA	product should be shared to used B
+			7	Go to user B whatsapp	NA	User B sould be received that product link
+			8	User B click that link	NA	user B able to click that link & it takes him through the proper page & product should be display 
+			9	User A go to homepage	NA	home page should be displayed
+			10	click on logout button	NA	Welcome page should be displayed
+			11	close the browser	NA	Browser should be closed
+						
+IT_Tc_04	Verify that a user can add a beauty product to the Wishlist and able to move the same product from the Wishlist to the Cart.	*check for internet connection                  * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	NA	home page should be displayed
+			4	click on beauty page	NA	Beauty page should be display
+			5	select a product	NA	product should be display 
+			6	click and like the product	NA	product should be moved to wishlist
+			7	click on wishlist feature	NA	wishlist page should be display
+			8	click that product to add to cart	NA	product should be moved to cart
+			9	go to cart page	NA	cart page should be display along with product
+			9	go to homepage	NA	home page should be displayed
+			10	click on logout button	NA	Welcome page should be displayed
+			11	close the browser	NA	Browser should be closed
+						
+IT_Tc_05	Verify that ShopperStack sends an order confirmation email to the user's email account after an order is placed successfully.	*check for internet connection                  * check or browser & URL  *check for UN & PWD	1	Open the browser and enter the URL	https://www.shoppersstack.com/	welcome page should be display
+			2	click on login button	NA	login page should be displayed
+			3	Enter valid UN & PWD	NA	home page should be displayed
+			4	click on beauty page	NA	Beauty page should be display
+			5	select a product	NA	product should be display 
+			6	click on buy now button	NA	payment page should be display
+			7	enter valid credentials	NA	order should be confirmed and user get an confirmation message on gmail
+			8	Go to Gmail	NA	welcome page should be display
+			9	Enter valid UN & PWD	NA	home page should be displayed
+			10	click on inbox feature	NA	All email's should be display along with order confirmation email
+			10	click on logout button of Gmail	NA	Welcome page should be displayed
+			11	click on logout button of Shopperstack	NA	Welcome page should be displayed
+			12	close the browser	NA	Browser should be closed
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
+						
